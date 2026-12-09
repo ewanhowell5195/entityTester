@@ -253,10 +253,18 @@ function setBlock(commands, block, x, z) {
       blockstates.push(`${key}=${value}`)
     }
   }
+  let suffix = blockstates.length ? `[${blockstates.join(",")}]` : ""
+  if (block.nbt) {
+    const props = []
+    for (const [key, value] of Object.entries(block.nbt)) {
+      props.push(`${key}:${value}`)
+    }
+    suffix += `{${props.join()}}`
+  }
   if (block.fill) {
-    commands.push(`fill ${x + block.fill[0]} ${yValue + 1 + block.fill[1]} ${z + block.fill[2]} ${x + block.fill[3]} ${yValue + 1 + block.fill[4]} ${z + block.fill[5]} ${block.id}${blockstates.length ? `[${blockstates.join(",")}]` : ""}`)
+    commands.push(`fill ${x + block.fill[0]} ${yValue + 1 + block.fill[1]} ${z + block.fill[2]} ${x + block.fill[3]} ${yValue + 1 + block.fill[4]} ${z + block.fill[5]} ${block.id}${suffix}`)
   } else {
-    commands.push(`setblock ${x} ${yValue + 1} ${z} ${block.id}${blockstates.length ? `[${blockstates.join(",")}]` : ""}`)
+    commands.push(`setblock ${x} ${yValue + 1} ${z} ${block.id}${suffix}`)
   }
 }
 

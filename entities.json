@@ -958,6 +958,9 @@
       "name": "banner",
       "id": "white_banner",
       "type": "block",
+      "blockstate": {
+        "rotation": 0
+      },
       "variants": [
         "white_banner",
         "light_gray_banner",
@@ -1316,6 +1319,10 @@
       "blockstate": {
         "facing": "south",
         "has_book": "true"
+      },
+      "nbt": {
+        "Book": "{id:\"minecraft:written_book\",count:1,components:{\"minecraft:written_book_content\":{title:\"Entity Tester\",author:\"Ewan Howell\",pages:[\"Entity Tester\\n\\nA world to test your entity textures and models!\",\"Every entity is laid out in rows. You can switch between all regular entities, their variants, baby mobs, and their jockey combinations.\"]}}}",
+        "Page": 0
       }
     },
     {
@@ -1475,9 +1482,6 @@
           "cold"
         ]
       }
-    },
-    {
-      "id": "tadpole"
     },
     {
       "name": "chest_boat",
@@ -2273,6 +2277,9 @@
           null
         ]
       }
+    },
+    {
+      "id": "tadpole"
     },
     {
       "id": "camel"

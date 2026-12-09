@@ -22,22 +22,22 @@ fill 2 -60 -98 5 -57 -98 barrier
 fill 8 -60 -98 11 -57 -98 barrier
 fill 14 -60 -98 17 -57 -98 barrier
 fill 20 -60 -98 23 -57 -98 barrier
-setblock 15 -60 -88 white_banner
-setblock 17 -60 -88 light_gray_banner
-setblock 19 -60 -88 gray_banner
-setblock 21 -60 -88 black_banner
-setblock 23 -60 -88 brown_banner
-setblock 25 -60 -88 red_banner
-setblock 27 -60 -88 orange_banner
-setblock 29 -60 -88 yellow_banner
-setblock 31 -60 -88 lime_banner
-setblock 33 -60 -88 green_banner
-setblock 35 -60 -88 cyan_banner
-setblock 37 -60 -88 light_blue_banner
-setblock 39 -60 -88 blue_banner
-setblock 41 -60 -88 purple_banner
-setblock 43 -60 -88 magenta_banner
-setblock 45 -60 -88 pink_banner
+setblock 15 -60 -88 white_banner[rotation=0]
+setblock 17 -60 -88 light_gray_banner[rotation=0]
+setblock 19 -60 -88 gray_banner[rotation=0]
+setblock 21 -60 -88 black_banner[rotation=0]
+setblock 23 -60 -88 brown_banner[rotation=0]
+setblock 25 -60 -88 red_banner[rotation=0]
+setblock 27 -60 -88 orange_banner[rotation=0]
+setblock 29 -60 -88 yellow_banner[rotation=0]
+setblock 31 -60 -88 lime_banner[rotation=0]
+setblock 33 -60 -88 green_banner[rotation=0]
+setblock 35 -60 -88 cyan_banner[rotation=0]
+setblock 37 -60 -88 light_blue_banner[rotation=0]
+setblock 39 -60 -88 blue_banner[rotation=0]
+setblock 41 -60 -88 purple_banner[rotation=0]
+setblock 43 -60 -88 magenta_banner[rotation=0]
+setblock 45 -60 -88 pink_banner[rotation=0]
 setblock -15 319 -82 tinted_glass
 setblock -13 319 -82 tinted_glass
 setblock -31 -60 -76 waxed_copper_golem_statue[facing=south]
