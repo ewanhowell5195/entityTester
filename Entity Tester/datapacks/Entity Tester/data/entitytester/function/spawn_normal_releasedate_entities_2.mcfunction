@@ -109,5 +109,6 @@ summon nautilus 11 -60 -10 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,In
 summon zombie_nautilus 13 -60 -10 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1}
 summon parched 15 -60 -10 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1}
 summon camel_husk 17 -60 -10 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1,equipment:{saddle:{id:"saddle"}}}
-summon sulfur_cube 0 -60 -4 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1,Size:1}
+summon sulfur_cube -1 -60 -4 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1,Size:1}
+summon cushion 1 -60 -4 {NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1}
 schedule function entitytester:update_delayed_ai 4t

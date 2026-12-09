@@ -422,7 +422,8 @@
           "dark_oak_boat",
           "mangrove_boat",
           "cherry_boat",
-          "pale_oak_boat"
+          "pale_oak_boat",
+          "poplar_boat"
         ]
       }
     },
@@ -1496,7 +1497,8 @@
           "dark_oak_chest_boat",
           "mangrove_chest_boat",
           "cherry_chest_boat",
-          "pale_oak_chest_boat"
+          "pale_oak_chest_boat",
+          "poplar_chest_boat"
         ]
       }
     },
@@ -1761,6 +1763,29 @@
           "{body:{id:\"brown_mushroom_block\"}}",
           "{body:{id:\"honeycomb_block\"}}",
           "{body:{id:\"dirt\"}}"
+        ]
+      }
+    },
+    {
+      "id": "cushion",
+      "variants": {
+        "color": [
+          null,
+          "light_gray",
+          "gray",
+          "black",
+          "brown",
+          "red",
+          "orange",
+          "yellow",
+          "lime",
+          "green",
+          "cyan",
+          "light_blue",
+          "blue",
+          "purple",
+          "magenta",
+          "pink"
         ]
       }
     }
