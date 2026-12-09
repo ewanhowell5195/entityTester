@@ -1788,6 +1788,10 @@
           "pink"
         ]
       }
+    },
+    {
+      "id": "frostbite",
+      "burns": true
     }
   ],
   "baby": [
@@ -2375,6 +2379,10 @@
           "{body:{id:\"dirt\"}}"
         ]
       }
+    },
+    {
+      "id": "frostbite",
+      "burns": true
     }
   ],
   "jockey": [
@@ -2811,6 +2819,14 @@
       "nbt": {
         "Passengers": "[{id:husk,NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1},{id:parched,NoAI:1,NoGravity:1,Silent:1,PersistenceRequired:1,Invulnerable:1}]"
       }
+    },
+    {
+      "id": "chicken",
+      "passenger": {
+        "id": "frostbite",
+        "baby": true
+      },
+      "burns": true
     }
   ]
 }
