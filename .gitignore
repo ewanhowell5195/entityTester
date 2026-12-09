@@ -2,6 +2,7 @@ Entity Tester/players/
 Entity Tester/data/minecraft/*
 !Entity Tester/data/minecraft/scoreboard.dat
 !Entity Tester/data/minecraft/world_gen_settings.dat
+Entity Tester/data/fabric/
 Entity Tester/dimensions/minecraft/*
 !Entity Tester/dimensions/minecraft/overworld
 Entity Tester/dimensions/minecraft/overworld/data/
